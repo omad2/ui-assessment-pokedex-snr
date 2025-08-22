@@ -1,0 +1,1 @@
+export { PokemonDetailDialog } from './PokemonDetailDialog';
